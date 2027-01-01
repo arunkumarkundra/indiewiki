@@ -9,18 +9,18 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@fontsource-variable/atkinson-hyperlegible-mono": "^5.3.0",
-    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.0",
-    "@fontsource/atkinson-hyperlegible-mono": "^5.3.0",
-    "@fontsource/atkinson-hyperlegible-next": "^5.3.0",
+    "@fontsource-variable/atkinson-hyperlegible-mono": "^6.0.0",
+    "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.0",
+    "@fontsource/atkinson-hyperlegible-mono": "^6.0.0",
+    "@fontsource/atkinson-hyperlegible-next": "^6.0.0",
     "@resvg/resvg-js": "^2.6.2",
-    "js-yaml": "^5.5.0",
-    "markdown-it": "^15.0.3",
+    "js-yaml": "^5.6.2",
+    "markdown-it": "^15.2.2",
     "markdown-it-container": "^4.0.0",
-    "satori": "^0.61.0"
+    "satori": "^0.67.2"
   },
   "devDependencies": {
-    "html-validate": "^11.16.2"
+    "html-validate": "^11.30.0"
   },
   "private": true,
   "type": "module",
